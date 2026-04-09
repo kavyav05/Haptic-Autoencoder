@@ -1,3 +1,11 @@
+'''
+Haptic Autoencoder - trained on images from the VisGel dataset and uses the DeepJSCC architecture as a baseline. 
+Please note that the below was used with a high-RAM A100 Google Colab instance, with all files converted to .tar archive files 
+ready to be pulled from Google Drive storage.
+
+'''
+
+
 import os
 import glob
 import math
